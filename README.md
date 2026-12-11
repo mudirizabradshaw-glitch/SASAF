@@ -33,8 +33,8 @@ If your dataset path differs from the default, edit `DATASET_PATH` in the first 
 ## Run locally
 
 ```bash
-git clone https://github.com/mudirizabradshaw-glitch/ONE.git
-cd ONE
+git clone https://github.com/mudirizabradshaw-glitch/SASAF.git
+cd SASAF
 pip install -r requirements.txt
 ```
 
