@@ -85,3 +85,10 @@ print(f"{class_names[best]} ({probs[best]:.1%})")
 | `SASAF_maize_disease_classifier.ipynb` | Training, evaluation, export and inference |
 | `requirements.txt` | Python dependencies for local runs |
 | `README.md` | This file |
+| `LICENSE` | MIT License for the code |
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE).
+
+The MIT License covers the code only. The training images belong to the [Corn or Maize Leaf Disease Dataset](https://www.kaggle.com/datasets/smaranjitghose/corn-or-maize-leaf-disease-dataset) and are subject to that dataset's own terms, which are listed on its Kaggle page. A model trained on that data may be subject to those terms too, so check them before using or redistributing the trained model, especially for commercial use.
